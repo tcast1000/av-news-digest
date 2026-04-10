@@ -28,8 +28,8 @@ _HTML_HEAD = """<!DOCTYPE html>
   .header {{ background:linear-gradient(135deg,#1a1a2e 0%,#16213e 60%,#0f3460 100%); padding:36px 32px 28px; }}
   .header h1 {{ margin:0 0 6px; color:#e0e7ff; font-size:26px; letter-spacing:.5px; }}
   .header p  {{ margin:0; color:#a5b4fc; font-size:14px; }}
-  .section {{ border-left:5px solid {color}; margin:20px 24px; border-radius:0 8px 8px 0; background:#fafbff; overflow:hidden; }}
-  .section-header {{ background:{color}; padding:12px 18px; }}
+  .section {{ border-left:5px solid #1a1a2e; margin:20px 24px; border-radius:0 8px 8px 0; background:#fafbff; overflow:hidden; }}
+  .section-header {{ padding:12px 18px; }}
   .section-header h2 {{ margin:0; color:#fff; font-size:16px; font-weight:700; letter-spacing:.3px; }}
   .article {{ padding:14px 18px; border-bottom:1px solid #e8eaf0; }}
   .article:last-child {{ border-bottom:none; }}
